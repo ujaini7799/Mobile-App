@@ -1,0 +1,5 @@
+{
+  "name": "Mobile Dashboard Login",
+  "description": "A mobile-friendly login and dashboard application built with React and Tailwind CSS, simulating a native app experience.",
+  "requestFramePermissions": []
+}
